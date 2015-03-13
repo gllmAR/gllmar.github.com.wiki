@@ -1,0 +1,22 @@
+* Pour publier sans avoir à passer par un hébergement externe: [source ici](http://stackoverflow.com/questions/13808020/include-an-svg-hosted-on-github-in-markdown)
+
+
+l'adresse de mon site web  [http://gllmar.github.io](http://gllmar.github.io)
+
+ou en raw sécurisé [https://rawgithub.com/gllmar/](https://rawgithub.com/gllmar/)
+
+
+Simplement:
+`![](http://gllmar.github.io/img/svg/loop.svg)`
+![](http://gllmar.github.io/img/svg/loop.svg)
+
+
+une manière élégante de pouvoir linker les images offline et online : 
+
+    <img src="../img/svg/loop.svg" 
+    	onerror='this.onerror = null; this.src="http://gllmar.github.io/img/svg/loop.svg"' />
+
+
+<img src="../img/svg/loop.svg" 
+	onerror='this.onerror = null; this.src="http://gllmar.github.io/img/svg/loop.svg"' />
+
